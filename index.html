@@ -4,10 +4,10 @@
 *{box-sizing:border-box}
 body{margin:0;background:#203036;color:#fff;font:14px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;overflow:hidden;user-select:none;overscroll-behavior:none}
 #view,main{position:fixed;inset:0;width:100%;height:100%;touch-action:none}#view{cursor:grab}#view:active{cursor:grabbing}main{pointer-events:none}
-main:before,main:after{content:"";position:absolute;inset:0 0 auto;height:180px;background:linear-gradient(#0e14187d,transparent)}
-main:after{inset:auto 0 0;background:linear-gradient(transparent,#10151cc4)}
 header,footer{position:absolute;z-index:2;display:flex;align-items:center;gap:12px}header{top:26px;left:30px;right:30px;justify-content:space-between}
-h1{font:500 30px Georgia,serif;margin:0 0 5px;letter-spacing:-.7px}small{font-size:13px;font-weight:450}header section{text-shadow:0 1px 5px #0008}
+h1{font:500 30px Georgia,serif;margin:0 0 5px;letter-spacing:-.7px}small{font-size:13px;font-weight:450}
+body.walk header section{display:none}
+body.walk header{justify-content:flex-end}
 nav,.panel{padding:5px;border:1px solid #ffffff3b;background:#16201fdc;border-radius:26px;display:flex;align-items:center;gap:4px;box-shadow:0 4px 20px #0002;backdrop-filter:blur(16px);pointer-events:auto}
 button,select{cursor:pointer;pointer-events:auto;border:0;color:inherit;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:21px;padding:0 16px;height:40px;background:transparent;font:600 14px -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;white-space:nowrap}
 select{appearance:none;padding-right:12px}option{color:#152121;background:#fff}
@@ -29,8 +29,7 @@ body.walk #measures,body:not(.walk) .indoors,body.walk .overhead{display:none!im
 @media(max-height:520px){header{top:8px}#mode{top:0}footer{bottom:8px}#hint,#measures,small{display:none!important}h1{font-size:19px}#joy{bottom:70px}}
 body{background:radial-gradient(ellipse at 48% 49%, #faf6ea 12%,#dadfd5 100%);height:100vh}
 body:not(.walk){color:#213b35}
-body:not(.walk) main:before,body:not(.walk) main:after{display:none}
-body:not(.walk) #hint,body:not(.walk) header section{text-shadow:none}
+body:not(.walk) #hint{text-shadow:none}
 body:not(.walk) nav,body:not(.walk) .panel{background:#fffdf6ee;border:1px solid #20383518;box-shadow:0 6px 26px #26362e13,0 1px 3px #162c2112}
 body:not(.walk) button:hover{background:#e2ebdf}
 body:not(.walk) button.active,body:not(.walk) button.active:hover{background:#193b35;color:#f9fff8}
